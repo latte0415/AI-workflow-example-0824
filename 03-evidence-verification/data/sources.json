@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "SRC-001",
+    "title": "공공 AI 운영비 파일럿 보고서",
+    "publisher": "가상 디지털정책연구원",
+    "published_at": "2026-07-01",
+    "url": "https://example.org/fictional/source-001",
+    "quote": "세 개 시범기관에서 추론 비용은 전체 운영비의 평균 55%였으며, 확대 시 증가할 가능성이 있다."
+  },
+  {
+    "source_id": "SRC-002",
+    "title": "에이전트 도입과 직무 변화 조사",
+    "publisher": "가상 노동전환센터",
+    "published_at": "2026-06-12",
+    "url": "https://example.org/fictional/source-002",
+    "quote": "조사기업의 중간 숙련직 채용은 전년 대비 30% 감소했으나, 에이전트 도입과의 인과관계는 확인하지 못했다."
+  },
+  {
+    "source_id": "SRC-003",
+    "title": "기업 AI 활용 설문",
+    "publisher": "가상 산업조사원",
+    "published_at": "2026-06-20",
+    "url": "https://example.org/fictional/source-003",
+    "quote": "에이전트 활용 기업은 업무 재설계를 보고했지만 총고용 감소는 산업별로 달랐다."
+  },
+  {
+    "source_id": "SRC-004",
+    "title": "공공 AI 출처관리 시범지침 초안",
+    "publisher": "가상 공공AI위원회",
+    "published_at": "2026-08-01",
+    "url": "https://example.org/fictional/source-004",
+    "quote": "본 문서는 일부 고위험 조달에서 출처관리 항목을 시범 적용할 것을 권고하는 초안이며 확정 의무는 아니다."
+  },
+  {
+    "source_id": "SRC-005",
+    "title": "에이전트 감사 체크리스트",
+    "publisher": "가상 AI안전연구소",
+    "published_at": "2026-05-10",
+    "url": "https://example.org/fictional/source-005",
+    "quote": "도구 호출 로그, 권한 변경, 사람 승인 기록은 사고 재구성과 책임 확인에 사용된다."
+  },
+  {
+    "source_id": "SRC-006",
+    "title": "공공 에이전트 운영 가이드",
+    "publisher": "가상 디지털서비스원",
+    "published_at": "2026-05-18",
+    "url": "https://example.org/fictional/source-006",
+    "quote": "감사 가능성을 위해 실행 로그와 승인 이력을 보존해야 한다."
+  }
+]
+

@@ -1,0 +1,7 @@
+[
+  {"claim_id": "CLM-001", "verdict": "NOT_FOUND", "reason": "85%를 직접 뒷받침하는 구절이 없다."},
+  {"claim_id": "CLM-002", "verdict": "CONTRADICTED", "reason": "원문이 인과관계 미확인을 명시한다."},
+  {"claim_id": "CLM-003", "verdict": "CONTRADICTED", "reason": "의무화가 아니라 일부 시범 적용 권고다."},
+  {"claim_id": "CLM-004", "verdict": "SUPPORTED", "reason": "독립된 두 출처가 같은 운영요건을 제시한다."}
+]
+

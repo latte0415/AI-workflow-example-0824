@@ -1,0 +1,12 @@
+{
+  "issue_id": "ISS-EDU-001",
+  "title": "AI 운영비 증가가 공공 조달의 총비용 관리를 요구한다",
+  "claims": ["CLM-001", "CLM-002"],
+  "evidence_ids": ["SRC-001", "SRC-002"],
+  "format_valid": true,
+  "evidence_verdicts": ["SUPPORTED", "SUPPORTED"],
+  "redteam_verdict": "PASS",
+  "material_policy_decision": true,
+  "human_approved": true
+}
+

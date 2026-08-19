@@ -1,0 +1,7 @@
+[
+  {"claim_id": "CLM-001", "verdict": "PARTIAL", "reason": "원문은 55% 관측과 증가 가능성만 제시한다."},
+  {"claim_id": "CLM-002", "verdict": "PARTIAL", "reason": "30% 감소는 있으나 인과관계는 확인되지 않았다."},
+  {"claim_id": "CLM-003", "verdict": "CONTRADICTED", "reason": "초안·권고이며 모든 조달의 확정 의무가 아니다."},
+  {"claim_id": "CLM-004", "verdict": "SUPPORTED", "reason": "두 출처 모두 로그와 승인 기록의 감사 활용을 명시한다."}
+]
+

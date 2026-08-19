@@ -1,0 +1,11 @@
+{
+  "weekly_repetition": true,
+  "parallel_workers": true,
+  "conditional_rollback": true,
+  "resume_from_checkpoint": false,
+  "automatic_version_log": true,
+  "automatic_retry": false,
+  "enforced_human_approval": true,
+  "multi_team_standardization": true
+}
+

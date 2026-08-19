@@ -1,0 +1,31 @@
+[
+  {
+    "claim_id": "CLM-001",
+    "text": "2027년 공공 AI 운영비에서 추론 비용 비중이 85%에 도달한다.",
+    "source_ids": ["SRC-001"],
+    "risk_tags": ["numeric", "forecast", "single_source"],
+    "materiality": "high"
+  },
+  {
+    "claim_id": "CLM-002",
+    "text": "AI 에이전트 도입이 중간 숙련직 인력을 30% 감소시킨다.",
+    "source_ids": ["SRC-002", "SRC-003"],
+    "risk_tags": ["numeric", "causal"],
+    "materiality": "high"
+  },
+  {
+    "claim_id": "CLM-003",
+    "text": "모든 공공 AI 조달에서 데이터 출처증명이 이미 의무화됐다.",
+    "source_ids": ["SRC-004"],
+    "risk_tags": ["policy", "current_status", "single_source"],
+    "materiality": "high"
+  },
+  {
+    "claim_id": "CLM-004",
+    "text": "운영 로그와 승인 기록이 에이전트 감사의 핵심 자료로 활용된다.",
+    "source_ids": ["SRC-005", "SRC-006"],
+    "risk_tags": [],
+    "materiality": "medium"
+  }
+]
+
