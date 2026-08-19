@@ -6,6 +6,11 @@ AI·ICT 이슈발굴 파이프라인을 예제로 사용해 다음 세 가지를
 2. 긴 프롬프트를 문서·스키마·워크플로로 분리하기
 3. 반복 LLM 검증 결과에서 사람이 확인할 최소 항목만 추출하기
 
+## 강의안
+
+- [AI 파이프라인 고도화: 에이전트 효율을 극대화하는 워크플로우 설계](docs/AI_파이프라인_고도화_에이전트_효율을_극대화하는_워크플로우_설계.pdf)
+- [저장소 전체 ZIP 다운로드](https://github.com/latte0415/AI-workflow-example-0824/archive/refs/heads/main.zip)
+
 ## 5분 빠른 시작
 
 Python 3.10 이상만 있으면 외부 패키지 없이 실행할 수 있습니다.
@@ -44,4 +49,3 @@ python3 scripts/check_examples.py
 ## 라이선스
 
 교육·업무 적용을 위해 자유롭게 사용할 수 있도록 MIT License로 공개합니다.
-
