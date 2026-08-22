@@ -31,3 +31,4 @@ python3 03-evidence-verification/build_review_packet.py
 
 기본 실행은 Markdown 검토 패킷을 표준 출력으로 보여줍니다.
 
+코드 없이 진행하려면 `exercise.md`의 네 주장을 읽고 `templates/human-review-packet.md`에 사람이 확인할 항목만 옮긴 뒤 `example-answer.md`와 비교합니다.

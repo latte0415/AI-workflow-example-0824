@@ -26,3 +26,4 @@ python3 02-workflow-design/run_workflow_demo.py
 
 이 데모는 외부 LLM을 호출하지 않습니다. 한 개 후보가 `DRAFT → VERIFIED → REDTEAMED → HUMAN_APPROVAL → PUBLISHED`로 이동하는 과정을 보여줍니다.
 
+코드 없이 진행하려면 `workflow-canvas.md`를 복사해 자신의 업무 단계와 실패 시 돌아갈 위치만 먼저 채우고, `example-answer.md`와 비교합니다.

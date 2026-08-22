@@ -9,6 +9,7 @@ AI·ICT 이슈발굴 파이프라인을 예제로 사용해 다음 세 가지를
 ## 강의안
 
 - [AI 파이프라인 고도화: 에이전트 효율을 극대화하는 워크플로우 설계](docs/AI_파이프라인_고도화_에이전트_효율을_극대화하는_워크플로우_설계.pdf)
+- [비개발자를 위한 처음 시작하기](START_HERE.md)
 - [저장소 전체 ZIP 다운로드](https://github.com/latte0415/AI-workflow-example-0824/archive/refs/heads/main.zip)
 
 ## 5분 빠른 시작
@@ -21,6 +22,8 @@ python3 02-workflow-design/run_workflow_demo.py
 python3 03-evidence-verification/build_review_packet.py
 python3 scripts/check_examples.py
 ```
+
+코드를 실행하지 않아도 `templates/`의 세 문서 양식과 각 폴더의 `example-answer.md`를 바로 사용할 수 있습니다. 처음이라면 [START_HERE.md](START_HERE.md)부터 읽으세요.
 
 ## 폴더 안내
 

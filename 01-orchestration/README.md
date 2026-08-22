@@ -31,3 +31,4 @@
 python3 01-orchestration/assess_orchestration.py
 ```
 
+실행하지 않는 경우에는 `adoption-checklist.md`의 예/아니오 개수만 세어도 같은 판단 기준을 적용할 수 있습니다.
